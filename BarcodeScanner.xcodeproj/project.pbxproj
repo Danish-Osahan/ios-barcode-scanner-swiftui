@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		69D0276B2ED70E4B001824CF /* BarCodeScannerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D0276A2ED70E4B001824CF /* BarCodeScannerViewModel.swift */; };
+		69D0276D2ED70F7D001824CF /* Alert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D0276C2ED70F7D001824CF /* Alert.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		693996632EC304DB00DB0989 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +32,26 @@
 		693996522EC304D900DB0989 /* BarcodeScanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BarcodeScanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		693996622EC304DB00DB0989 /* BarcodeScannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarcodeScannerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		6939966C2EC304DB00DB0989 /* BarcodeScannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarcodeScannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		69D0276A2ED70E4B001824CF /* BarCodeScannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerViewModel.swift; sourceTree = "<group>"; };
+		69D0276C2ED70F7D001824CF /* Alert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alert.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		69A14DC32EC31A8100B6E73F /* Exceptions for "BarcodeScanner" folder in "BarcodeScanner" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 693996512EC304D900DB0989 /* BarcodeScanner */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		693996542EC304D900DB0989 /* BarcodeScanner */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				69A14DC32EC31A8100B6E73F /* Exceptions for "BarcodeScanner" folder in "BarcodeScanner" target */,
+			);
 			path = BarcodeScanner;
 			sourceTree = "<group>";
 		};
@@ -75,6 +95,8 @@
 		693996492EC304D900DB0989 = {
 			isa = PBXGroup;
 			children = (
+				69D0276C2ED70F7D001824CF /* Alert.swift */,
+				69D0276A2ED70E4B001824CF /* BarCodeScannerViewModel.swift */,
 				693996542EC304D900DB0989 /* BarcodeScanner */,
 				693996652EC304DB00DB0989 /* BarcodeScannerTests */,
 				6939966F2EC304DB00DB0989 /* BarcodeScannerUITests */,
@@ -236,6 +258,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				69D0276D2ED70F7D001824CF /* Alert.swift in Sources */,
+				69D0276B2ED70E4B001824CF /* BarCodeScannerViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -399,6 +423,8 @@
 				DEVELOPMENT_TEAM = 6Y56RLH52T;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BarcodeScanner/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to access camera in order to scan QRcodes .";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -409,7 +435,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = swiftUI.BarcodeScanner;
+				PRODUCT_BUNDLE_IDENTIFIER = barcode.ios;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -428,6 +454,8 @@
 				DEVELOPMENT_TEAM = 6Y56RLH52T;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BarcodeScanner/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to access camera in order to scan QRcodes .";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -438,7 +466,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = swiftUI.BarcodeScanner;
+				PRODUCT_BUNDLE_IDENTIFIER = barcode.ios;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
